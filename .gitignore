@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# DB
+*.db
+*.sqlite
+*.sqlite3
+
+# настройки VSCode
+.vscode/ 
