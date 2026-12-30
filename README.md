@@ -123,4 +123,4 @@ git push -u origin main
 - **GitHub:** `https://github.com/AntonGitOrlov/my-fastapi-project`
 - **Docker Hub:**
 	- **ToDo-сервис:** `https://hub.docker.com/r/antondockorlov/todo-service`
-	- **Сервис сокращения URL (Short URL): **`https://hub.docker.com/r/antondockorlov/shorturl-service`
+	- **Сервис сокращения URL (Short URL):** `https://hub.docker.com/r/antondockorlov/shorturl-service`

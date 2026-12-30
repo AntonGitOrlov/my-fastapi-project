@@ -43,7 +43,7 @@ def shorten_url(item: URLItem):
         (short_id, item.url, 0)
     )
     conn.commit()
-    return {"short_url": f"http://127.0.0.1:8000/{short_id}"}
+    return {"short_url": f"http://127.0.0.1:8001/{short_id}"}
 
 # ===== GET /{short_id} =====
 @app.get("/{short_id}")
